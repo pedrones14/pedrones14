@@ -26,7 +26,7 @@ Sou estudante de **Engenharia de Controle e Automação** no **Instituto Federal
 - **Controle e instrumentação:** controladores PID, condicionamento de sinais e calibração de sensores
 - **Redes industriais:** Modbus RTU e CAN Bus
 
-Atuo também como líder do setor de Eletrônica da Equipe 7 Capitães, equipe de barco solar da instituição, campeã nacional do Desafio Solar Brasil em 2026.
+Fui líder do setor de Eletrônica da Equipe 7 Capitães, equipe de barco solar da instituição, e atualmente atuo como membro. Sob a minha liderança, a equipe sagrou-se campeã nacional do Desafio Solar Brasil em 2026.
 
 ---
 
@@ -36,7 +36,6 @@ Atuo também como líder do setor de Eletrônica da Equipe 7 Capitães, equipe d
 |---|---|---|
 | **[7capitaes-telemetry](https://github.com/pedrones14/7capitaes-telemetry)** | Sistema de telemetria sem fio que mede tensões e correntes, transmite os dados por LoRa e os apresenta em um painel de monitoramento em tempo real. Inclui calibração do ADC, comunicação Modbus com controlador MPPT e documentação técnica | `ESP32-S3` `LoRa` `MQTT` `Node-RED` `Modbus RTU` |
 | **[VisualPID](https://github.com/pedrones14/VisualPID)** | Simulador visual de controladores PID em página HTML única, que permite ajustar parâmetros, observar a resposta do sistema e exportar os dados | `HTML` `CSS` `JavaScript` |
-| **Monitoramento remoto de piscina** *(em desenvolvimento)* | Dispositivo flutuante com ESP32 para monitorar temperatura, pH e ORP da água, com envio dos dados à nuvem e painel web responsivo | `ESP32` `IoT` `Sensores` `Painel web` |
 
 ---
 
@@ -83,5 +82,5 @@ Atuo também como líder do setor de Eletrônica da Equipe 7 Capitães, equipe d
 Estou à disposição para trocar experiências sobre sistemas embarcados, IoT, automação e controle.
 
 [![GitHub](https://img.shields.io/badge/GitHub-pedrones14-181717?style=flat&logo=github&logoColor=white)](https://github.com/pedrones14)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Seu%20perfil-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
-[![E-mail](https://img.shields.io/badge/E--mail-seu%40email.com-d93025?style=flat&logo=gmail&logoColor=white)](mailto:seu@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20Henrique-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-henrique-nascimento-de-oliveira-1a933b2a0/)
+[![E-mail](https://img.shields.io/badge/E--mail-hnascimento.p14%40gmail.com-d93025?style=flat&logo=gmail&logoColor=white)](mailto:hnascimento.p14@gmail.com)
